@@ -1,0 +1,40 @@
+*
+{
+    font-family: "Roboto", sans-serif;
+}
+.card
+{
+    border: 1px solid lightgray;
+    width: 350px;
+    overflow: hidden;
+    border-radius: 20px;
+}
+img
+{
+    width: 100%;
+}
+.card-body
+{
+    padding: 10px;
+    padding-top: 0%;
+}
+.esPosible
+{
+    color:green;
+}
+.noEsPosible
+{
+    color:red;
+}
+.lgTxt
+{
+    font-size: large;
+}
+.mdTxt
+{
+    font-size: medium;
+}
+.smTxt
+{
+    font-size: small;
+}
