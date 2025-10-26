@@ -56,7 +56,7 @@ const ventas = [{imagen:"https://fotos.perfil.com/2018/09/21/trim/950/534/nueva-
                 posibleMascota:true,
                },
             
-               {imagen:"https://resizer.glanacion.com/resizer/fhK-tSVag_8UGJjPMgWrspslPoU=/768x0/filters:quality(80)/cloudfront-us-east-1.images.arcpublishing.com/lanacionar/CUXVMXQE4JD5XIXX4X3PDZAVMY.jpg",
+               {imagen:"assets/img/real-estate-374107_1280.jpg",
                 titulo:"Penthouse do lujo en terraza panoramica",
                 descripcion:"Este penthouse de lujo ofrece una terraza panoramica con vistas espectaculares",
                 direccion:"567 Skyline Avenue, Skyview City CA 56789",
