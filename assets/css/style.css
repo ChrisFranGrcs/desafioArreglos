@@ -47,11 +47,21 @@ header p
 {
     padding: 15px;
 }
+.gallery-ventas
+{
+    margin: 20px;
+    gap: 50px;
+}
+.gallery-alquileres
+{
+    margin: 20px;
+    gap: 50px;
+}
 .card
 {
     border: 1px solid lightgray;
-    width: 350px;
-    height: 400px;
+    width: 400px;
+    height: 450px;
     overflow: hidden;
     border-radius: 15px;
     flex-direction: column;
@@ -66,7 +76,7 @@ header p
 }
 .card-body
 {
-    flex: 1;
+    flex: 2;
     padding: 10px;
     padding-top: 0%;
 }
